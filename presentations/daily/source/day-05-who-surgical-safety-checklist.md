@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Complete the anaesthesia machine and medication check.
 - Confirm that the pulse oximeter is on the patient and functioning.
 
+**In simple terms:** Sign In happens before anaesthesia and confirms the basics.
+
+**Visual guide:** Identity, site, procedure and consent → Site marked → Anaesthesia and medication check → Pulse oximeter
+
 **Key point:** Sign In confirms the basics before anaesthesia begins.
 
 ### Time Out: before incision
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Review the surgical plan and anticipated critical events.
 - Resolve discrepancies before incision.
 
+**In simple terms:** Time Out is the team’s final check before the incision.
+
+**Visual guide:** Team pause before incision → Confirm identity, site and procedure → Review plan and critical events → Resolve discrepancies
+
 **Key point:** The Time Out is a final team check before the procedure begins.
 
 ### Sign Out: before the patient leaves the theatre
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Confirm specimen labelling and documentation.
 - Review equipment problems and recovery concerns.
 - Use the debrief to improve teamwork and safety.
+
+**In simple terms:** Sign Out closes the procedure safely and prepares handover.
+
+**Visual guide:** Confirm procedure and counts → Confirm specimens and documentation → Review equipment and recovery concerns → Debrief
 
 **Key point:** Sign Out closes the loop and supports safe handover.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Ask how your facility adapts the checklist to local practice.
 
 **Supervision:** The entire team should participate in each pause; interns should follow their preceptor’s guidance.
+
+## Common mistakes to avoid
+
+- Using the checklist from memory
+- Skipping the team pause
+- Proceeding with an unresolved discrepancy
 
 ## Safety and supervision
 

@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Allow scrubbed team members to handle sterile supplies.
 - Limit nonessential movement and keep doors closed according to AORN guidance.
 
+**In simple terms:** The sterile field is a protected workspace: only sterile items and scrubbed staff belong inside.
+
+**Visual guide:** Set field close to use → One field per patient → Scrubbed staff handle supplies → Limit movement
+
 **Key point:** The sterile field must be protected throughout the procedure.
 
 ### Opening and presenting sterile supplies
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Open packs using aseptic technique.
 - Present supplies to the scrub nurse without reaching over the sterile field.
 
+**In simple terms:** Check the pack first, then open and present items without crossing the sterile field.
+
+**Visual guide:** Inspect packaging and indicator → Open aseptically → Present to scrub nurse without reaching over
+
 **Key point:** Packaging integrity and aseptic handling determine whether an item remains sterile.
 
 ### Breaks in sterility
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Unscrubbed staff must not touch or reach over the sterile field and should keep at least 30 cm away.
 - Take corrective action immediately when contamination is suspected.
 - For major breaks, the surgical team should evaluate whether wound classification changes.
+
+**In simple terms:** If you are not sure something is sterile, treat it as unsterile and tell the team.
+
+**Visual guide:** If in doubt: consider unsterile → Keep unscrubbed staff 30 cm away → Report and correct immediately
 
 **Key point:** Reporting a break early allows the team to protect the patient.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Explain how you would respond to a suspected break in sterility.
 
 **Supervision:** Perform this activity with the scrub nurse or preceptor present.
+
+## Common mistakes to avoid
+
+- Reaching over the sterile field
+- Using a pack with a damaged indicator
+- Ignoring suspected contamination
 
 ## Safety and supervision
 

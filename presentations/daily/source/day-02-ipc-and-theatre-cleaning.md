@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - After body-fluid exposure risk.
 - After touching a patient or the patient’s surroundings.
 
+**In simple terms:** Use the Five Moments to remember when hands must be cleaned.
+
+**Visual guide:** Before patient contact → Before aseptic task → After fluid exposure risk → After patient contact → After patient surroundings
+
 **Key point:** Hand hygiene is the most important measure to reduce transmission of microorganisms.
 
 ### Hand hygiene products and PPE
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Select gloves, gown, mask and eye protection according to anticipated exposure.
 - Remove PPE carefully and perform hand hygiene after removal.
 
+**In simple terms:** PPE protects you and the patient only when it is chosen and removed correctly.
+
+**Visual guide:** Choose PPE for the task → Don carefully → Remove carefully → Clean hands after removal
+
 **Key point:** PPE supports hand hygiene; it does not replace it.
 
 ### Cleaning and waste between cases
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Use the approved disinfectant and observe the required contact time.
 - Segregate sharps, infectious waste and general waste at the point of use.
 - Never recap needles; place sharps directly into the container.
+
+**In simple terms:** Cleaning removes soil; correct disinfection and waste separation prevent infection spread.
+
+**Visual guide:** Clean between cases → Observe disinfectant contact time → Segregate sharps and waste
 
 **Key point:** Cleaning, disinfection and waste segregation break the chain of infection.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Remove PPE and perform hand hygiene again.
 
 **Supervision:** Demonstrate the full sequence to your preceptor before performing it independently under supervision.
+
+## Common mistakes to avoid
+
+- Using hand rub when hands are visibly soiled
+- Removing gloves without hand hygiene
+- Mixing sharps with general waste
 
 ## Safety and supervision
 

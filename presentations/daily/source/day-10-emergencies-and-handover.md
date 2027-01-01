@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Use ABCDE: Airway, Breathing, Circulation, Disability and Exposure.
 - Act only within your supervised scope of practice.
 
+**In simple terms:** ABCDE helps you assess the patient in a fixed order and call for help early.
+
+**Visual guide:** A: Airway → B: Breathing → C: Circulation → D: Disability → E: Exposure
+
 **Key point:** Early recognition and a clear call for help are critical in an emergency.
 
 ### SBAR handover to recovery
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Assessment: describe your assessment and current condition.
 - Recommendation: state required monitoring, treatment or follow-up.
 
+**In simple terms:** SBAR gives recovery a clear handover in four parts.
+
+**Visual guide:** S: Situation → B: Background → A: Assessment → R: Recommendation
+
 **Key point:** SBAR gives recovery a clear, structured handover.
 
 ### Post-test, assessment and feedback
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Complete a supervised handover to recovery.
 - Receive assessment and feedback from your preceptor.
 - Reflect on what you learned and what remains difficult.
+
+**In simple terms:** The final day checks your knowledge, handover and reflection.
+
+**Visual guide:** Complete post-test → Supervised handover → Assessment and feedback → Intern feedback form
 
 **Key point:** Assessment and feedback close the orientation programme.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Complete the intern feedback form.
 
 **Supervision:** Emergency care and handover must be supervised according to facility policy.
+
+## Common mistakes to avoid
+
+- Waiting too long to call for help
+- Giving handover without SBAR
+- Providing care beyond your supervised scope
 
 ## Safety and supervision
 

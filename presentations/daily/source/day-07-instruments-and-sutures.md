@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Grasping instruments include forceps.
 - Retracting instruments hold tissue or wound edges open.
 
+**In simple terms:** Match the instrument to its job: cut, clamp, grasp or retract.
+
+**Visual guide:** Cutting: scissors and scalpel → Clamping: haemostat → Grasping: forceps → Retracting: retractor
+
 **Key point:** Knowing instrument function helps you pass the right item safely.
 
 ### Instrument flow to CSSD
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - CSSD cleans, inspects, disinfects or sterilizes items according to their use.
 - Store and distribute processed instruments according to facility procedure.
 
+**In simple terms:** Instruments follow a reprocessing pathway from the theatre to CSSD and back.
+
+**Visual guide:** Point-of-use pre-cleaning → Transport to CSSD → Clean, inspect and sterilize → Store and distribute
+
 **Key point:** Safe reprocessing begins at the point of use and continues through CSSD.
 
 ### Needles and sutures
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Handle needles with a needle holder.
 - Do not recap needles.
 - Pass sharps through a neutral zone.
+
+**In simple terms:** Keep your hands away from the needle and never recap it.
+
+**Visual guide:** Use a needle holder → Do not recap → Pass through a neutral zone
 
 **Key point:** Safe sharps handling prevents injury to the team and patient.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Demonstrate safe needle handling.
 
 **Supervision:** Use a training set or actual instruments only under preceptor supervision.
+
+## Common mistakes to avoid
+
+- Recapping needles
+- Passing sharps hand-to-hand
+- Not identifying the instrument function
 
 ## Safety and supervision
 

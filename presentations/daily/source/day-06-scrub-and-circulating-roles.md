@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Maintain active communication with the circulating nurse.
 - Remain vigilant about sterility throughout the procedure.
 
+**In simple terms:** The scrub nurse works inside the sterile field and supports the surgeon.
+
+**Visual guide:** Maintain sterile field → Pass instruments → Anticipate needs → Communicate with circulator
+
 **Key point:** The scrub role combines technical skill with continuous team communication.
 
 ### Circulating nurse role
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Monitor room sterility and traffic control.
 - Assist with counts and team communication.
 
+**In simple terms:** The circulating nurse coordinates the team outside the sterile field.
+
+**Visual guide:** Coordinate care outside field → Support medications and specimens → Monitor room and traffic → Assist counts and documentation
+
 **Key point:** The circulating nurse connects the sterile field with the wider perioperative team.
 
 ### Team communication and supervision
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Speak up about hazards, counts discrepancies or sterility concerns.
 - Assist the circulating nurse only under supervision.
 - Do not scrub, perform the final count or sign count records without direct supervision.
+
+**In simple terms:** Good teamwork means speaking up early and knowing your supervised role.
+
+**Visual guide:** Brief before case → Communicate actively → Speak up about hazards → Follow supervision limits
 
 **Key point:** Clear communication and clear supervision limits protect the patient.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Reflect on one communication strength or difficulty.
 
 **Supervision:** Your preceptor must directly supervise any scrub, count or count-record activity.
+
+## Common mistakes to avoid
+
+- Assuming you can scrub or perform the final count without supervision
+- Poor handover communication
+- Not speaking up about hazards
 
 ## Safety and supervision
 

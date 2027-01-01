@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Restricted areas require surgical attire, including head coverage.
 - Ask the preceptor to confirm the exact zone rules used in your theatre.
 
+**In simple terms:** Think of the theatre as three zones. The closer you are to the sterile procedure, the stricter the clothing rules.
+
+**Visual guide:** Unrestricted: facility policy → Semi-restricted: scrub apparel → Restricted: surgical attire and head cover
+
 **Key point:** Zone rules protect patients and staff by controlling contamination and traffic.
 
 ### Surgical attire
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Wear clean attire and follow facility rules for personal items and footwear.
 - Change attire when required by local policy.
 
+**In simple terms:** Dress for the zone. Hair and beard coverage help reduce contamination.
+
+**Visual guide:** Cover hair → Cover beard in restricted areas → Wear clean attire → Follow facility rules
+
 **Key point:** Correct attire is one barrier against surgical site infection.
 
 ### Ethics and patient privacy
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Protect patient modesty, dignity and confidentiality at all times.
 - Speak up about hazards, even as an intern.
 - Follow facility rules for photography, personal belongings and information sharing.
+
+**In simple terms:** Patient safety includes respect: confirm the right patient and protect their privacy.
+
+**Visual guide:** Confirm identity, site and consent → Protect modesty → Keep information confidential
 
 **Key point:** Safe care combines technical practice with respect and confidentiality.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Ask one question about patient privacy or ethics.
 
 **Supervision:** Complete the tour with your preceptor; do not enter restricted areas without the required attire.
+
+## Common mistakes to avoid
+
+- Wearing street clothes in restricted areas
+- Forgetting head or beard coverage
+- Discussing patient details where others can overhear
 
 ## Safety and supervision
 

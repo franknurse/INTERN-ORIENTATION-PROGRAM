@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Use the antiseptic hand rub or scrub method specified by your theatre protocol.
 - Allow hands to dry completely before gowning.
 
+**In simple terms:** Clean your hands first, then let them dry before gowning.
+
+**Visual guide:** Prepare hands → Perform surgical antisepsis → Let hands dry
+
 **Key point:** Surgical hand antisepsis reduces microorganisms on the hands before barrier protection is applied.
 
 ### Sterile gowning
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Use the gowning method taught by your preceptor.
 - Ask for help if any part of the gowning process is uncertain.
 
+**In simple terms:** Do not touch non-sterile surfaces while gowning.
+
+**Visual guide:** Open gown aseptically → Don gown → Ask for help if needed
+
 **Key point:** Gowning creates a sterile barrier only when aseptic technique is maintained.
 
 ### Gloving and glove integrity
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Inspect gloves for integrity immediately after donning.
 - Reinspect gloves throughout use.
 - Change torn or contaminated gloves using sterile technique.
+
+**In simple terms:** Gloves protect only while they remain intact.
+
+**Visual guide:** Don sterile gloves → Inspect immediately → Reinspect during use → Change if torn or contaminated
 
 **Key point:** A glove is protective only while it remains intact and uncontaminated.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Explain what you would do if a glove became torn.
 
 **Supervision:** Your preceptor must assess this return demonstration before you perform the skill under supervision.
+
+## Common mistakes to avoid
+
+- Gowning before surgical hand antisepsis
+- Touching non-sterile surfaces while gowning
+- Not inspecting gloves
 
 ## Safety and supervision
 
