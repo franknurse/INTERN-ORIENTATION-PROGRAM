@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Know the fire alarm, extinguisher and evacuation route.
 - Follow the facility fire-response procedure immediately.
 
+**In simple terms:** Fire needs heat, fuel and oxygen; prevent ignition and know the response.
+
+**Visual guide:** Keep flammables away from ignition → Use diathermy as instructed → Know alarm and extinguisher → Follow fire response
+
 **Key point:** Fire safety requires prevention, early recognition and immediate action.
 
 ### Sharps injury and PEP
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Start PEP as early as possible, within 72 hours, under medical guidance.
 - Follow facility protocols for exposure assessment and follow-up.
 
+**In simple terms:** After a sharps injury, wash, report and seek PEP quickly.
+
+**Visual guide:** Wash with soap and water → Report immediately → Start PEP as early as possible, within 72 hours
+
 **Key point:** Immediate reporting and early PEP are time-critical after exposure.
 
 ### Spaulding classification and CSSD
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Semicritical items contact mucous membranes or non-intact skin and require high-level disinfection or sterilization.
 - Noncritical items contact intact skin and require cleaning and low-level disinfection.
 - Point-of-use pre-cleaning supports effective CSSD reprocessing.
+
+**In simple terms:** The reprocessing level depends on where the item touches the patient.
+
+**Visual guide:** Critical: sterilize → Semicritical: high-level disinfection or sterilize → Noncritical: clean and low-level disinfection
 
 **Key point:** The required reprocessing level depends on how the item contacts the patient.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Explain immediate actions after a sharps injury.
 
 **Supervision:** Follow CSSD infection-control and PPE requirements during the visit.
+
+## Common mistakes to avoid
+
+- Recapping needles
+- Delaying sharps-injury reporting or PEP
+- Using the wrong reprocessing level
 
 ## Safety and supervision
 

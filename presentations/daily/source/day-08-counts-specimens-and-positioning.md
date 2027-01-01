@@ -28,6 +28,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Do not perform the final count or sign count records without direct supervision.
 - Report any discrepancy immediately.
 
+**In simple terms:** Counts happen at four key moments; the team must confirm them.
+
+**Visual guide:** Before procedure → Before cavity closure → At skin closure → At staff changeover
+
 **Key point:** Accurate counts and documentation prevent retained items and treatment errors.
 
 ### Specimen handling
@@ -37,6 +41,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Handle, transport and document specimens accurately.
 - Never rely on memory for labelling.
 
+**In simple terms:** Label the specimen at collection, not later from memory.
+
+**Visual guide:** Collect at point of care → Label immediately → Confirm with team → Document accurately
+
 **Key point:** Correct labelling ensures the right specimen reaches the right test.
 
 ### Positioning and pressure injury
@@ -45,6 +53,10 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 - Use a structured positioning risk assessment according to facility policy.
 - Use appropriate padding, positioning and skin monitoring.
 - Report positioning events or near misses according to policy.
+
+**In simple terms:** Immobile patients cannot feel pressure, so positioning must be checked carefully.
+
+**Visual guide:** Assess risk → Position and pad correctly → Monitor skin → Report events or near misses
 
 **Key point:** Positioning is a safety intervention, not only a technical task.
 
@@ -59,6 +71,12 @@ Prepared for supervised intern orientation. Follow facility SOPs and preceptor s
 5. Explain one positioning risk and one prevention measure.
 
 **Supervision:** The final count and count records require direct supervision.
+
+## Common mistakes to avoid
+
+- Signing the final count without supervision
+- Labelling a specimen later from memory
+- Ignoring pressure areas
 
 ## Safety and supervision
 

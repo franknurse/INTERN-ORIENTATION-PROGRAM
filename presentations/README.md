@@ -1,6 +1,6 @@
 # Daily 30-minute presentations
 
-Ten evidence-based PowerPoint decks support the two-week intern nurse orientation programme. Each deck is designed for a 30-minute morning session and includes objectives, key concepts, guided practice, safety rules, knowledge checks and references.
+Ten evidence-based PowerPoint decks support the two-week intern nurse orientation programme. Each deck is designed for a 30-minute morning session and includes objectives, visual diagrams, simple-language explanations, guided practice, common mistakes, safety rules, knowledge checks and references.
 
 ## Week 1: Foundations and safety
 
